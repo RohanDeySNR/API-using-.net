@@ -1,0 +1,6 @@
+@PR1_HostAddress = http://localhost:5143
+
+GET {{PR1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
